@@ -1,0 +1,10 @@
+{
+  "format": "quasar-datapack",
+  "id": "wayfarers-kit",
+  "name": "The Wayfarer's Kit",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": "Quasar",
+  "system": "Any system",
+  "description": "Rules of the road, hazards of the wild and a few creatures met along the way, written to fit any game. An example of a Quasar datapack."
+}

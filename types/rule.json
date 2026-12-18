@@ -1,0 +1,11 @@
+{
+  "key": "rule",
+  "label": "Travel Rule",
+  "plural": "Travel Rules",
+  "icon": "book",
+  "fields": [
+    { "key": "when", "label": "Use it when", "kind": "text" },
+    { "key": "category", "label": "Category", "kind": "select", "options": ["Travel", "Rest", "Supplies", "Weather"] },
+    { "key": "related", "label": "See also", "kind": "links" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "key": "hazard",
+  "label": "Hazard",
+  "plural": "Hazards",
+  "icon": "flag",
+  "fields": [
+    { "key": "terrain", "label": "Found in", "kind": "tags" },
+    { "key": "danger", "label": "Danger", "kind": "select", "options": ["Nuisance", "Serious", "Deadly"] },
+    { "key": "signs", "label": "Warning signs", "kind": "longtext" },
+    { "key": "avoid", "label": "Getting past", "kind": "longtext" }
+  ]
+}
